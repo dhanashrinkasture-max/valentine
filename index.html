@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta charset="UTF-8">
+  <title>Important Question</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: radial-gradient(circle, #ffb3c6, #590d22);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Georgia', serif;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 50px 45px;
+      text-align: center;
+      border-radius: 60px 60px 80px 80px;
+      box-shadow:
+        0 20px 40px rgba(0,0,0,0.25),
+        inset 0 0 20px rgba(255,182,193,0.3);
+      animation: floatCard 4s ease-in-out infinite;
+    }
+
+    h1 {
+      color: #9d0208;
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+
+    .sub {
+      font-size: 14px;
+      color: #6a040f;
+      margin-bottom: 25px;
+      font-style: italic;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 14px 34px;
+      border-radius: 999px;
+      border: none;
+      font-size: 17px;
+      cursor: pointer;
+      transition: 0.4s ease;
+      font-family: 'Georgia', serif;
+    }
+
+    #yes {
+      background: #9d0208;
+      color: white;
+    }
+
+    #no {
+      background: #ffd6e0;
+      color: #6a040f;
+    }
+
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .sparkle {
+      position: absolute;
+      font-size: 20px;
+      animation: fall 8s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(120vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+
+@media (max-width: 600px) {
+
+  .card {
+    width: 90%;
+    padding: 35px 25px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .poem-section h1 {
+    font-size: 26px;
+  }
+
+  .poem-section p {
+    font-size: 16px;
+    line-height: 1.7;
+    padding: 0 10px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px 24px;
+  }
+}
+
+
+
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>Will you be my Valentine😃?</h1>
+    <div class="sub">(Yes, I’m asking anyway.😜)</div>
+
+    <div class="buttons">
+      <button id="yes" onclick="goNext()">Of Course, Yes😉</button>
+      <button id="no" onclick="handleNoClick()">Noooo😏</button>
+    </div>
+  </div>
+
+  <script>
+    function goNext() {
+      window.location.href = "poem.html";
+    }
+
+    const noBtn = document.getElementById("no");
+    let noClickedOnce = false;
+
+    function handleNoClick() {
+      if (!noClickedOnce) {
+        noBtn.innerText = "Obviously, Yes😌";
+        noBtn.style.background = "#9d0208";
+        noBtn.style.color = "white";
+        noBtn.style.transform = "scale(1.1)";
+        noClickedOnce = true;
+      } else {
+        goNext();
+      }
+    }
+
+    setInterval(() => {
+      const sparkle = document.createElement("div");
+      sparkle.className = "sparkle";
+      sparkle.innerHTML = "🍕";
+      sparkle.style.left = Math.random() * 100 + "vw";
+      sparkle.style.animationDuration = (Math.random() * 3 + 5) + "s";
+      document.body.appendChild(sparkle);
+
+      setTimeout(() => sparkle.remove(), 8000);
+    }, 500);
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta charset="UTF-8">
+<title>For You My Favourite Person💖</title>
+<div class="letter">
+  <p>
+    YOUR MESSAGE HERE
+  </p>
+</div>
+
+<style>
+/* ---------- GLOBAL ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(#800f2f, #590d22);
+  overflow-x: hidden;
+}
+
+/* ---------- POEM SECTION ---------- */
+.poem-section {
+  min-height: 100vh;
+  padding: 80px 20px;
+  text-align: center;
+  color: #fff;
+  background: radial-gradient(circle, #ffccd5, #800f2f);
+}
+
+.poem-section h1 {
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.poem-section p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.9;
+}
+
+
+
+/* ---------- ANIMATIONS ---------- */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* floating hearts */
+.heart {
+  position: fixed;
+  font-size: 18px;
+  animation: floatUp 6s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+
+
+/* ---------- ENVELOPE ---------- */
+.envelope-wrapper {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.envelope {
+  position: relative;
+  width: 140px;
+  height: 90px;
+  margin: auto;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.envelope:hover {
+  transform: scale(1.05);
+}
+
+.envelope-body {
+  width: 100%;
+  height: 100%;
+  background: #f2b5c8;
+  border-radius: 6px;
+}
+
+.envelope-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 70px solid transparent;
+  border-right: 70px solid transparent;
+  border-bottom: 50px solid #e598b1;
+}
+
+.heart-seal {
+  position: absolute;
+  top: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 20px;
+  color: #800f2f;
+}
+
+.open-text {
+  margin-top: 15px;
+  font-size: 16px;
+  opacity: 0.8;
+}
+
+/* ---------- LETTER ---------- */
+.letter {
+  max-width: 500px;
+  margin: 40px auto 0;
+  padding: 30px;
+  background: #fff;
+  color: #590d22;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+  display: none;
+}
+
+.letter.show {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.letter p {
+  font-size: 17px;
+  line-height: 1.8;
+text-align: left;
+  text-indent: 10px;
+}
+
+
+@media (max-width: 600px) {
+
+  .card {
+    width: 90%;
+    padding: 35px 25px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .poem-section h1 {
+    font-size: 26px;
+  }
+
+  .poem-section p {
+    font-size: 16px;
+    line-height: 1.7;
+    padding: 0 10px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px 24px;
+  }
+}
+
+
+
+</style>
+</head>
+<script>
+function openLetter() {
+  const letter = document.getElementById("letter");
+
+  if (letter.classList.contains("show")) {
+    // close letter
+    letter.classList.remove("show");
+    setTimeout(() => {
+      letter.style.display = "none";
+    }, 800); // match CSS transition
+  } else {
+    // open letter
+    letter.style.display = "block";
+    setTimeout(() => {
+      letter.classList.add("show");
+    }, 10);
+  }
+}
+</script>
+
+<body>
+
+<!-- POEM -->
+<section class="poem-section">
+  <h1>For You My Favourite Person💖</h1>
+  <p>
+    AMRUTA,<br><br>
+    मेरी पूरी कहानी हो तुम, हर पन्ने में बसी परी हो तुम<br>
+कहानीयों से बनी मेरी एक किताब हो तुम |<br>
+मेरे मन में सुझी कविता हो तुम, मेरे कागज पे उतरी हो तुम<br>
+मेरी लीखी हर पंक्ती में समायी हो तुम |<br>
+मेरे दिन में हो तुम, मेरी तारोंकी रात में हो तुम<br>
+मेरी हसते हुए गुजर रही शाम हो तुम |<br>
+मेरी मुस्कुराहट की वजह हो तुम, मेरी हसी हो तुम<br>
+मेरे दाये बाये आगे पीछे साथ हो तुम |<br>
+मैंने खुदा से की गुजारिश हो तुम, हर शाम की इबादत हो तुम<br>
+मेरा खुदा जानता है मेरे लिए कितनी खास हो तुम |<br>
+मेरे हर सपने में आती हो तुम, सपने में अपना बनाती हो तुम<br>
+नींद खुलते ही चेहरे पे आती मुस्कान हो तुम |<br>
+मेरी कलम हो तुम, मेरा कागज भी हो तुम<br>
+मेरी हर लिखावट का वजूद हो तुम |<br>
+मेरी रोशनी हो तुम, अंधेरे में हुआ उजाला हो तुम<br> 
+मेरे जैसे मुसाफिर को मिला एक घर हो तुम |<br>
+मेरा आसमा हो तुम, उसमे बसा बादल हो तुम<br>
+भरी धूप में हुई हल्की-सी बारिश हो तुम |<br>
+मेरा सावन हो तुम, उससे आई खुशहाली हो तुम<br>
+फिर हर जगह छाई हरियाली हो तुम<br>
+मुझे नहीं पता मेरे लिए क्या हो तुम, <br>
+मुझे है पता बस मेरी हो तुम |<br>
+  </p>
+
+
+
+<!-- Envelope Section -->
+<div class="envelope-wrapper">
+  <div class="envelope" onclick="openLetter()">
+    <div class="envelope-top"></div>
+    <div class="envelope-body"></div>
+    <div class="heart-seal">❤</div>
+  </div>
+  <p class="open-text">Click to open💌</p>
+</div>
+
+<!-- Letter -->
+<div class="letter" id="letter">
+<p><br>
+Amruta,🩷<br><br>
+
+This Valentine’s Day, I just want to tell you something simple.<br><br>
+
+Our friendship means a lot to me. Truly.<br>
+Talking to you always feels safe. Being with you feels calm. I don’t ever want to lose what we have, not at any cost.<br><br>
+
+You matter to me more than you know.<br><br>
+
+Amruta, you are the girl I fell in love with. I have never loved anyone the way I love you. This feeling is pure, honest, and real to me. You hold a very special place in my heart. No one can be YOU to me.<br>
+
+Whenever you need anything, please remember I am always here. I don’t expect anything back. I just want to see you happy. Your happiness means everything to me. Expect a lot from me. I may not be perfect, but I’ll always try to meet your expectations.<br><br>
+
+Our friendship saves me in every situation.<br>
+When I’m happy, I think of you.<br>
+When I’m sad, I think of you.<br>
+No matter what I feel, you are always in my thoughts.<br><br>
+
+Thank you for being in my life.<br>
+Thank you for being my best friend.<br>
+Thank you for staying and listening.<br>
+I’m really grateful to have you in my life.<br>
+Thank you for being you.<br><br>
+
+Happy Valentine’s Day🌻<br>
+Always wishing you happiness.<br><br><br>
+
+
+With all my heart,<br>
+Dhanashri💛
+<br><br>
+</p>
+</div>
+
+
+</section>
+
+
+<script>
+// floating hearts
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "🤍";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.bottom = "0";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 700);
+</script>
+
+</body>
+</html>
